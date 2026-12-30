@@ -1,6 +1,6 @@
 # Source: https://hub.kelee.one/plugins/Block_HTTPDNS.lpx
 # Name: HTTPDNS拦截器
-# Synced: 2026-12-29 (upstream content below, unmodified except this header)
+# Synced: 2026-12-30 (upstream content below, unmodified except this header)
 #!name=HTTPDNS拦截器
 #!desc=此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。
 #!openUrl=

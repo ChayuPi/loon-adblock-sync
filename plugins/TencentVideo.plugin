@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/loon/TencentVideo.plugin
 # Name: 腾讯视频 · 全量净化
-# Synced: 2026-12-29 (upstream content below, unmodified except this header)
+# Synced: 2026-12-30 (upstream content below, unmodified except this header)
 #!name = 腾讯视频 · 全量净化
 #!desc = 全量移除开屏、前贴/中插、暂停、后贴、锚点、详情页、信息流、搜索、下载页、个人中心、激励、会员推广与播放页 SVIP 推广；融合简洁模式、底栏独立开关与 QUIC 防穿透。
 #!author = TomCatXue
